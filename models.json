@@ -1,0 +1,6 @@
+{"models":[
+{"id":"google/gemma-3-4b-it","url":"https://huggingface.co/google/gemma-3-4b-it","license":"Gemma Terms of Use","access":"gated - accept terms on Hugging Face","status":"reference only, not hosted"},
+{"id":"Qwen/Qwen3-4B","url":"https://huggingface.co/Qwen/Qwen3-4B","license":"Apache-2.0","access":"public","status":"reference only, not hosted"},
+{"id":"google/gemma-3-270m","url":"https://huggingface.co/google/gemma-3-270m","license":"Gemma Terms of Use","access":"gated - accept terms on Hugging Face","status":"reference only, not hosted"},
+{"id":"meta-llama/Llama-3.3-70B-Instruct","url":"https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct","license":"Llama 3.3 Community License","access":"gated - accept license, manual approval","status":"reference only, not hosted"}
+]}
